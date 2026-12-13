@@ -1,5 +1,7 @@
 # homebrew-alcuin
 
+[![Codecov](https://codecov.io/gh/yungSNAT/homebrew-alcuin/branch/main/graph/badge.svg)](https://app.codecov.io/gh/yungSNAT/homebrew-alcuin)
+
 Install the [Alcuin](https://github.com/yungSNAT/Alcuin) command-line tool and MCP server with Homebrew on Apple silicon Macs or on Linux with an Arm64 or x86-64 processor.
 
 ## Install
@@ -9,3 +11,5 @@ brew install yungSNAT/alcuin/alcuin
 alcuin --version
 brew test yungSNAT/alcuin/alcuin
 ```
+
+The [Homebrew workflow](.github/workflows/homebrew.yml) installs and tests Alcuin on macOS and Linux. It checks each supported release archive against its platform and checksum. Codecov measures the Ruby formula in this tap.
